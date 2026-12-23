@@ -125,37 +125,6 @@ Development| Git, GitHub, REST APIs
 
 I believe in learning by building real-world projects and continuously improving code quality, performance, and user experience.
 
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img
-    src="https://gh-readme-profile.vercel.app/api?username=Vaibhav-1786&hide=forks,prs_merged,issues,contributed"
-    alt="Vaibhav-1786 GitHub Activity"
-  />
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Vaibhav-1786/Vaibhav-1786/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Vaibhav-1786/Vaibhav-1786/output/github-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/Vaibhav-1786/Vaibhav-1786/output/github-snake.svg"
-      alt="GitHub Contribution Snake"
-    />
-  </picture>
-</p>
 
 ---
 
